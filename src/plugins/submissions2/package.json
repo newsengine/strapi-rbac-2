@@ -39,8 +39,8 @@
     "react-quill": "^2.0.0"
   },
   "devDependencies": {
-    "@strapi/sdk-plugin": "^5.3.1",
-    "@strapi/strapi": "^5.10.2",
+    "@strapi/sdk-plugin": "^6.1.1",
+    "@strapi/strapi": "^5.67.0",
     "@strapi/typescript-utils": "^5.10.2",
     "@types/react": "^19.0.8",
     "@types/react-dom": "^19.0.3",
@@ -52,8 +52,8 @@
     "typescript": "^5.7.3"
   },
   "peerDependencies": {
-    "@strapi/sdk-plugin": "^5.3.1",
-    "@strapi/strapi": "^5.10.2",
+    "@strapi/sdk-plugin": "^6.1.1",
+    "@strapi/strapi": "^5.67.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.29.0",
