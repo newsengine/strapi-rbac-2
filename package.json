@@ -19,7 +19,7 @@
     "@strapi/plugin-users-permissions": "5.8.1",
     "@strapi/strapi": "5.8.1",
     "@tinymce/tinymce-react": "^6.0.0",
-    "axios": "^1.7.9",
+    "axios": "^1.21.0",
     "fs-extra": "^10.0.0",
     "mime-types": "^2.1.27",
     "pg": "8.8.0",
